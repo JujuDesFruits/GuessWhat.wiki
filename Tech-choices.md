@@ -1,11 +1,13 @@
-Front 
-* Vue.js
+Web : 
+* Front 
+  * Vue.js
 
-Back
-* Strapi (API, NodeJS)
+* Back
+  * Strapi (API, NodeJS)
 
-Database :
-* MongoDB
-
-Android sdk : 
-* Android x.x ?
+* Database :
+  * MongoDB
+ 
+Android : 
+  * App package name : com.ynov.guesswhat.app
+  * SDK : x.x ?
