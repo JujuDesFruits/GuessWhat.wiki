@@ -11,3 +11,4 @@ Web :
 Android : 
   * App package name : com.ynov.guesswhat.app
   * SDK : x.x ?
+
