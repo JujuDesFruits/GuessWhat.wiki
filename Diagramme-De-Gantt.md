@@ -1,0 +1,1 @@
+![GanttImage](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/GanttPrevisionnel.jpg?raw=true)
