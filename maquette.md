@@ -1,0 +1,1 @@
+![maquette](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/maquette.PNG?raw=true)
