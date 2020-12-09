@@ -1,16 +1,18 @@
 Le but est de définir les priorité des livrables du projet.
 Les taches sont listé par ordre croissante de priorité
 - [x] définition des méthodes et des outils de travail
-- [ ] maquettage web/mobile
+- [x] maquettage web/mobile
 - [x] Firewall serveur
-- [ ] BDD dispo
-- [ ] page de log 
-- [ ] SWOT
-- [ ] définition d'une charte visuel
-- [ ] page d'accueil
+- [x] BDD dispo
+- [x] page de log 
+- [x] SWOT
+- [x] définition d'une charte visuel
+- [ ] page question
+- [ ] serveur SMTP dispo
 - [ ] page Dashboard
 - [ ] définition d'un nom de domaine
+- [ ] page utilisateur
 - [ ] logo
-- [ ] descriptif web
+- [ ] plan de com
 - [ ] descriptif play store
-- [ ] ...
+- [ ] artwork
