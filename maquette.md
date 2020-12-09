@@ -17,4 +17,3 @@
 ![maquette16](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/maquette_16.PNG?raw=true)
 ![maquette17](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/maquette_17.PNG?raw=true)
 ![maquette18](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/maquette_18.PNG?raw=true)
-![maquette19](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/maquette_19.PNG?raw=true)
