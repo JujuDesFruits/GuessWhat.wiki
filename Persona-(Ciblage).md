@@ -1,32 +1,31 @@
 # Julien 
 Étudiant en droit 
-![](https://www.google.com/search?q=image+persona&sxsrf=ALeKk01va7nGyQnrwVTH7v-wfkd6shPxYw:1606292057205&tbm=isch&source=iu&ictx=1&fir=pt-wAU7RQAcZCM%252C7RZ_7bvgHm42dM%252C_&vet=1&usg=AI4_-kRYslt1YirpJlLXuQTA3KAj-wzMzA&sa=X&ved=2ahUKEwiZmeaboJ3tAhUSqxoKHeByCKgQ9QF6BAgDECI&biw=1745&bih=852#imgrc=pt-wAU7RQAcZCM)
-Détails 
-Personnalité
-
-* Age : 22 ans 
+![julien](https://images.vexels.com/media/users/3/206295/isolated/lists/bf7731bb87b58f8a862172acfd38f3db-young-man-pointing-character.png)   
+   
+Détails Personnalité
+* Age : 19 ans 
 * Genre : Homme
 * Famille : pas d’enfant
-* Éducation : Master en droit 
+* Éducation : Fac en droit 
 * Location : Paris, France
 * RS préféré : Instagram, Facebook
 
-Aime les soirées entre amis
+Aime les soirées entre amis et se poser des questions
 Adore animer les soirées avec des jeux tels que Picolo, etc.
 Passe entre 1 heure et 2 heures sur son smartphone par jour. 
 Prend les transports en commun
 
 
-# Marcelle
+# Géraldine
 Retraité
-
-Détails 
-Personnalité
-
+![geraldine](https://images.vexels.com/media/users/3/206245/isolated/lists/496fad7f9e95391e15fe42bd08279f92-standing-woman-reading-character.png)   
+   
+Détails Personnalité
 * Age : 40 ans
 * Genre : Femme
-* Famille :2 enfants 4 petits enfant
+* Famille :2 enfants
 * Location : Paris, France
+* catégorie socio professionnelle: Cadre
 * RS préféré :Facebook
 
 Aime regarder question pour un champion et autre émissions culturelle
