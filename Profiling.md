@@ -47,10 +47,10 @@ La recherche ci dessous tend à prouver qu'avec de nombreux mot clé permettant 
 
 Les réseaux sociaux sont aujourd’hui incontournable dans une stratégie de communication. Aujourd’hui la majeure partie de la population est présente sur les réseaux sociaux. Selon des études d’[hootsuite et We are social](https://www.blogdumoderateur.com/chiffres-reseaux-sociaux/) : 
 
-Sur les 7,79 milliards d’habitants, les mobinautes (5,15 milliards, 66 %) sont plus nombreux que les internautes (4,57 milliards, 59 %).
-Les utilisateurs actifs des réseaux sociaux sont au nombre de 3,96 milliards, soit 51 % de la population mondiale.
-Ils sont 3,91 milliards à se connecter aux médias sociaux depuis un mobile (99 %).
-Temps passé sur les réseaux sociaux en 2020 : 3h50 aux Philippines, 3h38 au Brésil, 2h08 aux États-Unis, 1h36 en France. La moyenne globale est de 2h22.
+* Sur les 7,79 milliards d’habitants, les mobinautes (5,15 milliards, 66 %) sont plus nombreux que les internautes (4,57 milliards, 59 %).
+* Les utilisateurs actifs des réseaux sociaux sont au nombre de 3,96 milliards, soit 51 % de la population mondiale.
+* Ils sont 3,91 milliards à se connecter aux médias sociaux depuis un mobile (99 %).
+* Temps passé sur les réseaux sociaux en 2020 : 3h50 aux Philippines, 3h38 au Brésil, 2h08 aux États-Unis, 1h36 en France. La moyenne globale est de 2h22.
 
 Il est donc important pour notre projet de travailler sur notre e réputation sur les réseaux sociaux, il est donc important dans notre cas de travailler sur Facebook qui est le plus gros réseau social du monde avec 2.701 milliards d’utilisateurs dans le monde.
 
