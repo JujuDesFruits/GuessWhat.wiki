@@ -138,6 +138,5 @@ Nous ne possédons aucune base de données
 4.1.5.   Moyens de communication et événements de communication
  
 
-+++++++Annexes : Plan de communication sous Excel avec date indicative en construction (20 janvier date de fin prévue FJ)++++++++++
-
+++Annexes : Plan de communication sous Excel avec date indicative en construction (20 janvier date de fin prévue FJ)++
 
