@@ -17,7 +17,7 @@ Prend les transports en commun
 
 
 # Géraldine
-Retraité
+Responsable communication
 ![geraldine](https://images.vexels.com/media/users/3/206245/isolated/lists/496fad7f9e95391e15fe42bd08279f92-standing-woman-reading-character.png)   
    
 Détails Personnalité
