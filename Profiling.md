@@ -133,6 +133,8 @@ _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages/_
 
 On peut observer que les personnes de 40 ans sont les personnes qui passent le plus de temps par semaine sur Facebook. Dans notre cas, notre stratégie de communication se portera sur Facebook afin de cibler la tranche d’age 35-45 ans, qui sont des personnes attirés par les paris et les applications mobiles. 
 
+Il serait intéressant d'atteindre les personnes de 40 ans sur Facebook avec une stratégie de communication adapté. De plus, les tendances actuelles sur le téléchargement des applications mobiles est en croissance chez les personnes plus agés contrairement aux jeunes ou elle stagne. De plus, nous souhaiterions orienter notre axe de communication afin de toucher les femmes qui sont minoritaire sur les applications mobiles. Sur Facebook nous pouvons voir qu'il y a plus de femmes que d'homme, 77% des femmes ont un compte facebook contre 66% pour les hommes.
+
 ## Instagram : 
 
 * 1 milliard d’utilisateurs se connectent au moins une fois par mois à Instagram.
@@ -143,7 +145,10 @@ On peut observer que les personnes de 40 ans sont les personnes qui passent le p
 ![](https://www.ludosln.net/wp-content/uploads/2020/03/Profil-type-utilisateur-instagram-demographie-a-jour.jpg)
 
 _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages_
-## LinkedIn :
+
+Instagram est le réseau social en pleine croissance actuellement, la tranche d'age 15-25 ans est majoritaire sur la plateforme. De plus, encore une fois les femmes sont plus présentes sur Instagram que les hommes. Dans notre cas, il serait intéressant d'utiliser instagram afin de cibler les jeunes femmes entre 15-25 ans. 
+
+## LinkedIn
 
 Selon Ludosln : 
 * 400 millions d’utilisateurs dont 100 millions se connectent au moins une fois par mois sur LinkedIn.
