@@ -70,11 +70,42 @@ Joue régulièrement sur sa tablette à des jeux tels que les mots croisés ou a
 Possède un chat
 
 # Présentation du canal de vente
-## Prospect froid
+## Prospects froid :
 
-## Prospect chaud
+Un prospect froid va être une personne qui ne connaît ni notre “entreprise” ni notre application/site et ou qui ne s'intéresse pas spécifiquement à notre appli/site et/ou à “style” culture G/pari. On considère cette personne comme prospects froid si elle possède au moins un intérêt pour :
+la culture G
+pari
+questions quotidienne ou philosophique
+compétition entre ami
 
-## Fidélisation
+Ils peuvent ainsi connaître l’application via ces différents procédés:
+Un bon classement sur playstore/Appstore
+Le bouche à oreille 
+Peut-être plus tard des pub sur d'autre applis et/ou sur youtube
+Une communication importantes sur les réseaux sociaux
+
+
+## Prospects chaud :
+ 
+Un prospect chaud est une personne qui s'intéresse déjà à notre site/app ou à notre style de “jeux” culture G/pari 
+
+Ou une personne qui cherche un jeux de culture général pour le faire réfléchir ou pour “l’amuser”
+
+Pour leur faire connaître et assurer leur utilisation du site/application :
+
+Pub sur d'autre application et site internet 
+Leur envoyé un mail avant la sortie de l’application pour ceux qui nous on laissait leur mail 
+
+
+
+## Fidélisation :
+
+Pour fidéliser les utilisateurs on pourrait : 
+
+Système de classement pour inciter les joueurs à être meilleurs que les autres et même que leurs amis 
+Une connexion quotidienne qui offre des récompenses comme des pièces pour jouer plus 
+Des paliers de classement ou de niveaux avec des pièces comme récompenses et des notification push lorsqu'ils ont pas joué depuis 2-3 jours en leur disant qu’ils sont presque au prochain palier 
+
 
 # E-réputation
 
