@@ -5,7 +5,7 @@ Pour définir les clients il est important de se pencher sur les clients apparte
 - [Betclic](https://www.betclic.fr/) Leader français des paris en ligne sportif
 - [Winamax](https://www.winamax.fr/en/) leader international des pari de poker et sportif
 - [Bookmaker](https://www.bookmaker.eu/live-lines/politics/political-events) top référencement de bookmaker évènementiel
-- sondage récréatif via les réseaux sociaux [Instagram](https://www.instagram.com/), [Facebook](https://www.facebook.com/)
+- Sondage récréatif via les réseaux sociaux [Instagram](https://www.instagram.com/), [Facebook](https://www.facebook.com/)
 - [Google form](https://docs.google.com/forms/u/0/) permet de diffuser des sondages gratuitement pour en collecter des résultats
 - Jeux de culture Général via [quizz](https://www.quizz.fr/category/culture-generale/)
 
