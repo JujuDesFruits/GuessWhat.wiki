@@ -2,11 +2,12 @@
 
 Pour définir les clients il est important de se pencher sur les clients appartenant aux concurrents et applications fournissant des alternatives similaires.
 
-- [betclic](https://www.betclic.fr/) Leader français des paris en ligne sportif
-- [winamax](https://www.winamax.fr/en/) leader international des pari de poker et sportif
-- [bookmaker](https://www.bookmaker.eu/live-lines/politics/political-events) top référencement de bookmaker évènementiel
-- sondage récréatif via les réseaux sociaux [instagram](https://www.instagram.com/), [facebook](https://www.facebook.com/)
-- [google form](https://docs.google.com/forms/u/0/) permet de diffuser des sondages gratuitement pour en collecter des résultats
+- [Betclic](https://www.betclic.fr/) Leader français des paris en ligne sportif
+- [Winamax](https://www.winamax.fr/en/) leader international des pari de poker et sportif
+- [Bookmaker](https://www.bookmaker.eu/live-lines/politics/political-events) top référencement de bookmaker évènementiel
+- sondage récréatif via les réseaux sociaux [Instagram](https://www.instagram.com/), [Facebook](https://www.facebook.com/)
+- [Google form](https://docs.google.com/forms/u/0/) permet de diffuser des sondages gratuitement pour en collecter des résultats
+- Jeux de culture Général via [quizz](https://www.quizz.fr/category/culture-generale/)
 
 Selon le site [digimind](https://blog.digimind.com/fr/agences/facebook-chiffres-essentiels#:~:text=57%25%20des%20utilisateurs%20sont%20des,ont%20plus%20de%2035%20ans.), les utilisateurs Facebook sont majoritairement des homme de 25-34 ans avec une médiane de 18 à 44 ans.   
 Concernant Instagram, le même [site](https://blog.digimind.com/fr/agences/instagram-chiffres-incontournables-2020-france-et-monde) illustre que les 25-34 ans sont les plus présent mais que 71% des utilisateur avait moins de 35 ans avec une légère majorité chez les femmes.   
@@ -23,8 +24,6 @@ Liste de comparaisons google trend :
 - [comparaison entre deviner, parier, miser](https://trends.google.com/trends/explore?geo=FR&q=deviner,parier,miser)
 
 mot les plus souvent rechercher/associer sur google suggest:
-- 
-- 
 
 
 # Choix des personnats
