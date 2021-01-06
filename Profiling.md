@@ -38,4 +38,4 @@ mot les plus souvent rechercher/associer sur google suggest:
 
 # E-réputation
 
-# Anticipation des tendance et sociologie de l'utilisateur
+# Anticipation des tendances et sociologie de l'utilisateur
