@@ -148,7 +148,7 @@ _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages_
 
 Instagram est le réseau social en pleine croissance actuellement, la tranche d'age 15-25 ans est majoritaire sur la plateforme. De plus, encore une fois les femmes sont plus présentes sur Instagram que les hommes. Dans notre cas, il serait intéressant d'utiliser instagram afin de cibler les jeunes femmes entre 15-25 ans. 
 
-## LinkedIn
+## LinkedIn 
 
 Selon Ludosln : 
 * 400 millions d’utilisateurs dont 100 millions se connectent au moins une fois par mois sur LinkedIn.
@@ -159,6 +159,8 @@ Selon Ludosln :
 ![](https://www.ludosln.net/wp-content/uploads/2017/03/Profil-type-utilisateur-linkedin-demographie.jpg)
 
 _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages_
+
+
 
 # Anticipation des tendances et sociologie de l'utilisateur
 ## Tendances :
