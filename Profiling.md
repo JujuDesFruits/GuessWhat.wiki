@@ -75,7 +75,7 @@ On peut observer que les personnes de 40 ans sont les personnes qui passent le p
 * 84% des utilisateurs d’Instagram ont moins de 49 ans !
 * 53% des utilisateurs d’Instagram y suivent des marques
 
-https://www.ludosln.net/wp-content/uploads/2020/03/Profil-type-utilisateur-instagram-demographie-a-jour.jpg
+![](https://www.ludosln.net/wp-content/uploads/2020/03/Profil-type-utilisateur-instagram-demographie-a-jour.jpg)
 
 ## LinkedIn :
 
@@ -85,6 +85,6 @@ Selon Ludosln :
 * 45% des personnes gagnant au moins 75 000 dollars / an sont sur LinkedIn.
 * Les utilisateurs de LinkedIn sont légèrement moins susceptibles d’utiliser d’autres réseaux sociaux.
 
-https://www.ludosln.net/wp-content/uploads/2017/03/Profil-type-utilisateur-linkedin-demographie.jpg
+![](https://www.ludosln.net/wp-content/uploads/2017/03/Profil-type-utilisateur-linkedin-demographie.jpg)
 
 # Anticipation des tendances et sociologie de l'utilisateur
