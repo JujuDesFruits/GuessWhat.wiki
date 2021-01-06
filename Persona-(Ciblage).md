@@ -29,4 +29,5 @@ Détails Personnalité
 * RS préféré :Facebook
 
 Aime regarder question pour un champion et autre émissions culturelle
-Joue régulièrement sur sa tablette à des jeux tels que les mots croisés ou autres jeux culturels 
+Joue régulièrement sur sa tablette à des jeux tels que les mots croisés ou autres jeux culturels
+Possède un chat
