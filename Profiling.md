@@ -154,4 +154,14 @@ Selon Ludosln :
 ![](https://www.ludosln.net/wp-content/uploads/2017/03/Profil-type-utilisateur-linkedin-demographie.jpg)
 
 _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages_
+
 # Anticipation des tendances et sociologie de l'utilisateur
+## Tendances :
+- Covid-19 : depuis plus d’un an on constate une évolution du digital jamais enregistrée auparavant. Augmentation des utilisateurs, potentiel levier pour trouver de nouveaux client.
+- Digital : Evolution du nombre d’utilisateurs qui ne cesse d’augmenter. (7% depuis 2019)
+- Jeux simplistes : Beaucoup de personnes cherchent aujourd’hui des jeux (passe temps) intuitive et sans contrainte de temps. L'exemple pertinent est le top des [jeux mobile playstore](https://play.google.com/store/apps/collection/cluster?clp=0g4cChoKFHRvcHNlbGxpbmdfZnJlZV9HQU1FEAcYAw%3D%3D:S:ANO1ljJ_Y5U&gsr=Ch_SDhwKGgoUdG9wc2VsbGluZ19mcmVlX0dBTUUQBxgD:S:ANO1ljL4b8c&gl=FR)    
+
+## Sociologie du consommateur :
+- Compétiteur culturel à la Recherche du savoir à travers des quizz interactifs.
+- Fan de compétition : ce sont des challengers qui ressentent l’obligation d’atteindre les sommets sur les jeux.
+- Fan d’apprentissage : application qui permet la création de question et donc une interaction entre des types de joueurs différent (multiculturelles)  
