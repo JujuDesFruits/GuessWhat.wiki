@@ -22,9 +22,17 @@ On retrouve une casi omniprésence des hommes sur les paris en ligne majoritaire
 Liste de comparaisons google trend :
 - [comparaison entre pari et bet](https://trends.google.com/trends/explore?geo=FR&q=bet,pari)
 - [comparaison entre deviner, parier, miser](https://trends.google.com/trends/explore?geo=FR&q=deviner,parier,miser)
+- [comparaison entre jeux culture et application culture](https://trends.google.com/trends/explore?geo=FR&q=jeux%20culture,application%20culture)
+- [comparaison entre jeux question, jeux paris](https://trends.google.com/trends/explore?geo=FR&q=jeux%20question,jeux%20paris)
 
-mot les plus souvent rechercher/associer sur google suggest:
-
+mot les plus souvent rechercher/associer sur google suggest:    
+Associer aux recherches google trend, on sait que les mots jeux et paris apporte un très gros trafique, mais comme l'illustre l'image ci dessous, ce serait une erreur que de ce limiter à ci peu puisque que le mot paris est trop souvent associer aux paris sportif domaine    
+![google suggest](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/google.PNG)   
+La recherche avec le mot clé culture semble rendre le mot pari plus pertinent cependant il s'agit en réalité d'un retour uniquement centré sur les lieux de culture à Paris. Encore une fois le mot jeux permet d'éviter l'amalgame et confirme la nécessité du mot clé.    
+![google suggest](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/google_1.PNG)
+![google suggest](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/google_2.PNG)   
+La recherche ci dessous tend à prouver qu'avec de nombreux mot clé permettant d'encadrer le mot pari, le marché nous semble favorable au vu de la non concurrence:    
+![google suggest](https://github.com/JujuDesFruits/GuessWhat/blob/main/img/google_4.PNG)
 
 # Choix des personnats
 
