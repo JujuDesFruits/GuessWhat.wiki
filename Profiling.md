@@ -64,6 +64,7 @@ Selon Ludosln :
 * 75% des utilisateurs passent au moins 20 minutes par jour sur Facebook !
 
 ![](https://www.ludosln.net/wp-content/uploads/2017/03/Profil-type-utilsateur-facebook-demographie-hd.jpg)
+
 _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages/_
 
 On peut observer que les personnes de 40 ans sont les personnes qui passent le plus de temps par semaine sur Facebook. Dans notre cas, notre stratégie de communication se portera sur Facebook afin de cibler la tranche d’age 35-45 ans, qui sont des personnes attirés par les paris et les applications mobiles. 
@@ -76,6 +77,7 @@ On peut observer que les personnes de 40 ans sont les personnes qui passent le p
 * 53% des utilisateurs d’Instagram y suivent des marques
 
 ![](https://www.ludosln.net/wp-content/uploads/2020/03/Profil-type-utilisateur-instagram-demographie-a-jour.jpg)
+
 _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages_
 ## LinkedIn :
 
@@ -86,5 +88,6 @@ Selon Ludosln :
 * Les utilisateurs de LinkedIn sont légèrement moins susceptibles d’utiliser d’autres réseaux sociaux.
 
 ![](https://www.ludosln.net/wp-content/uploads/2017/03/Profil-type-utilisateur-linkedin-demographie.jpg)
+
 _Source : https://www.ludosln.net/etude-demographie-reseaux-sociaux-et-usages_
 # Anticipation des tendances et sociologie de l'utilisateur
